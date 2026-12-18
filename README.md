@@ -58,6 +58,7 @@
   - 习题 [1-17](KandR/Chapter01/1-17.c)
   - 习题 [1-18](KandR/Chapter01/1-18.c)
   - 习题 [1-19](KandR/Chapter01/1-19.c)
+  - 习题 [1-20](KandR/Chapter01/1-20.c)
   ---
   - 笔记 [1](KandR/Chapter01/Notes/12.md)
   - 笔记 [2](KandR/Chapter01/Notes/15.md)
