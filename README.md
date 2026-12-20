@@ -76,7 +76,7 @@
 
 ---
 - 第三章
-  - 习题 [3-1](KandR/Chapter02/3-1.c)
+  - 习题 [3-1](KandR/Chapter03/3-1.c)
 ---
 - 第五章
   - 习题 [5-1](KandR/Chapter05/5-1.c)
