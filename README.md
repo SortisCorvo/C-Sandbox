@@ -65,10 +65,16 @@
   - 笔记 [3](KandR/Chapter01/Notes/28.md)
   - 笔记 [4](KandR/Chapter01/Notes/29.md)
   - 笔记 [5](KandR/Chapter01/Notes/30.md)
+
+---
 - 第二章
+  - 习题 [2-1](KandR/Chapter02/2-1.c)
   - 习题 [2-3](KandR/Chapter02/2-3.c)
   - 习题 [2-4](KandR/Chapter02/2-4.c)
   - 习题 [2-5](KandR/Chapter02/2-5.c)
+  - 习题 [2-10](KandR/Chapter02/2-10.c)
+
+---
 - 第五章
   - 习题 [5-1](KandR/Chapter05/5-1.c)
   - 习题 [5-2](KandR/Chapter05/5-2.c)
